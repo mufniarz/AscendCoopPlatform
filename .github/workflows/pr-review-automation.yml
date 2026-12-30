@@ -35,14 +35,15 @@ jobs:
         uses: actions/github-script@v7
         with:
           script: |
-            const owners = ['ASCENDynamics-NFP/project-pioneers'];
-            // Ask for a review from the maintainers team.
+            const teams = ['project-pioneers'];
+            // Request a review from the Project Pioneers team (the maintainers).
+            // The REST API resolves team slugs within the repo's org; do not prefix with the org name.
             await github.rest.pulls.requestReviewers({
               owner: context.repo.owner,
               repo: context.repo.repo,
               pull_number: context.payload.pull_request.number,
               reviewers: [],
-              team_reviewers: owners,
+              team_reviewers: teams,
             });
 
       - name: Comment with first-time contributor note

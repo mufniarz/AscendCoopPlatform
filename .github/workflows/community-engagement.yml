@@ -22,8 +22,6 @@ on:
     types: [opened]
   pull_request_target:
     types: [opened]
-  discussion:
-    types: [created]
 
 permissions:
   issues: write

@@ -1,57 +1,134 @@
-# Label definitions for the repository
-# Labels match those referenced in ISSUE_TEMPLATE frontmatter
+# Label definitions for the AscendCoopPlatform repository.
 #
-# To apply these labels in bulk, use the github/labeler action:
-#   - name: Labeler
-#     uses: github/labeler@v5
+# This file documents the labels used for triage. It mirrors the labels
+# configured in the repository settings (the source of truth). To keep them
+# in sync, update the repository settings first, then this file.
+#
+# Note: GitHub applies labels from issue/PR template frontmatter by exact,
+# case-insensitive name. Labels referenced by templates must exist here.
 
-# Type labels (used by issue templates)
-- name: bug
+# Type labels (referenced by issue templates)
+- name: Bug
   color: d73a4a
   description: Something isn't working
 
-- name: enhancement
+- name: Enhancement
   color: a2eeef
   description: Improve an existing feature
 
-- name: feature
-  color: a2eeef
-  description: New feature or request
-
-- name: documentation
+- name: Documentation
   color: 0075ca
   description: Documentation or documentation update
 
-- name: task
-  color: d4c5f9
-  description: Individual piece of work
+- name: "Effort: Easy"
+  color: c2e0c6
+  description: Low effort to resolve
 
-- name: epic
+- name: "Effort: Hard"
+  color: 8cac07
+  description: High effort to resolve
+
+- name: "Effort: Medium"
+  color: fbca04
+  description: Medium effort to resolve
+
+# Feature and planning
+- name: "Feature Story"
+  color: 7057ff
+  description: User-facing feature request
+
+- name: Question
+  color: d876e3
+  description: Further information is requested
+
+- name: Refactor
+  color: fbca04
+  description: Code cleanup or tech debt
+
+# Triage & workflow
+- name: Invalid
+  color: e6e6e6
+  description: This doesn't seem right
+
+- name: "Status: Code Review"
   color: 5319e7
-  description: Epic - large feature or initiative
+  description: Under code review
 
-# Triage & workflow labels
-- name: needs/triage
-  color: ededed
-  description: Needs triage and review
+- name: "Status: Done"
+  color: 0e8a16
+  description: Work has completed
 
-- name: help wanted
-  color: 008672
-  description: Extra attention is needed
+- name: "Status: Duplicate"
+  color: cfd3d7
+  description: This issue or pull request already exists
 
-- name: good first issue
+- name: "Status: In Progress"
+  color: oraaff
+  description: Work in progress
+
+- name: "Status: On Hold/Blocked"
+  color: 000000
+  description: Waiting on something external
+
+- name: "Status: Ready for Development"
+  color: 006b75
+  description: Ready for a developer to pick up
+
+- name: "Status: Won't Fix"
+  color: e6e6e6
+  description: Won't fix (for now)
+
+# Priority labels
+- name: "Priority: Critical"
+  color: b60205
+  description: Must be addressed ASAP
+
+- name: "Priority: High"
+  color: d93f0b
+  description: Urgent or high priority
+
+- name: "Priority: Low"
+  color: 0e8a16
+  description: Low priority
+
+- name: "Priority: Medium"
+  color: fbca04
+  description: Default priority level
+
+# Community labels
+- name: "Good First Issue"
   color: 7057ff
   description: Good for newcomers
 
-# Priority labels
-- name: priority/high
-  color: ff3d00
-  description: High priority
+- name: "Help Wanted"
+  color: 008672
+  description: Extra attention is needed
 
-- name: priority/medium
-  color: fbca04
-  description: Medium priority
+# Role labels
+- name: "Role: Admin"
+  color: 000000
+  description: Organization admin
 
-- name: priority/low
-  color: 0e8a16
-  description: Low priority
+- name: "Role: Design"
+  color: f9d0c4
+  description: Design work
+
+- name: "Role: Developer"
+  color: 005cc5
+  description: Development work
+
+- name: "Role: Product"
+  color: f9d0c4
+  description: Product management
+
+- name: "Role: QA"
+  color: 0052cc
+  description: Quality assurance
+
+- name: "Role: Schema Design"
+  color: 5319e7
+  description: Database schema design
+
+- name: codex
+  color: eeeeee
+  description: Codex-generated work

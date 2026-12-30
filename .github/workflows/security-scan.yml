@@ -38,7 +38,8 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Run Trivy vulnerability scanner
-        uses: aquasecurity/trivy-action@master
+        # Pinned to v0.36.0 (a9c7b0f) — do not track a mutable branch.
+        uses: aquasecurity/trivy-action@a9c7b0f06e461e9d4b4d1711f154ee024b8d7ab8
         with:
           scan-type: 'fs'
           scan-ref: '.'
@@ -54,7 +55,8 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Run Trivy config scan (workflows, Dockerfiles, manifests)
-        uses: aquasecurity/trivy-action@master
+        # Pinned to v0.36.0 (a9c7b0f) — do not track a mutable branch.
+        uses: aquasecurity/trivy-action@a9c7b0f06e461e9d4b4d1711f154ee024b8d7ab8
         with:
           scan-type: 'config'
           scan-ref: '.'

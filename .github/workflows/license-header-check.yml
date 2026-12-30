@@ -39,7 +39,12 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Fetch base branch for comparison
+        run: git fetch --no-recurse-submodules origin "${GITHUB_BASE_REF}"
+        env:
+          GITHUB_BASE_REF: ${{ github.base_ref }}
+
       - name: Check changed files for AGPL license header
-        run: node scripts/check-license-headers.js --changed
+        run: node scripts/check-license-headers.js
         env:
           GITHUB_BASE_REF: ${{ github.base_ref }}

@@ -9,6 +9,6 @@ contact_links:
   - name: 🐛 Bugs & Issues
     url: https://github.com/ASCENDynamics-NFP/AscendCoopPlatform/issues/new/choose
     about: Report bugs and technical issues
-  - name: 💖 Sponsor
-    url: https://github.com/sponsors/ASCENDynamics-NFP
-    about: Support our nonprofit work
+  - name: 💖 Support our work
+    url: https://buy.stripe.com/bIY5mC9sY1ob4TufYY
+    about: Support the nonprofit behind this project with a donation
