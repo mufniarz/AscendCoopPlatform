@@ -12,9 +12,9 @@ updates:
       time: "09:00"
     open-pull-requests-limit: 10
     reviewers:
-      - "ASCENDynamics-NFP/maintainers"
+      - "ASCENDynamics-NFP/project-pioneers"
     assignees:
-      - "ASCENDynamics-NFP/maintainers"
+      - "ASCENDynamics-NFP/project-pioneers"
     commit-message:
       prefix: "chore"
       include: "scope"
@@ -28,9 +28,9 @@ updates:
       time: "09:00"
     open-pull-requests-limit: 10
     reviewers:
-      - "ASCENDynamics-NFP/maintainers"
+      - "ASCENDynamics-NFP/project-pioneers"
     assignees:
-      - "ASCENDynamics-NFP/maintainers"
+      - "ASCENDynamics-NFP/project-pioneers"
     commit-message:
       prefix: "chore"
       include: "scope"
@@ -42,9 +42,9 @@ updates:
       interval: "monthly"
     open-pull-requests-limit: 5
     reviewers:
-      - "ASCENDynamics-NFP/maintainers"
+      - "ASCENDynamics-NFP/project-pioneers"
     assignees:
-      - "ASCENDynamics-NFP/maintainers"
+      - "ASCENDynamics-NFP/project-pioneers"
     commit-message:
       prefix: "chore"
       include: "scope"

@@ -35,7 +35,7 @@ jobs:
         uses: actions/github-script@v7
         with:
           script: |
-            const owners = ['ASCENDynamics-NFP/maintainers'];
+            const owners = ['ASCENDynamics-NFP/project-pioneers'];
             // Ask for a review from the maintainers team.
             await github.rest.pulls.requestReviewers({
               owner: context.repo.owner,
