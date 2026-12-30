@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Questions & Help
+    url: https://github.com/ASCENDynamics-NFP/AscendCoopPlatform/discussions
+    about: Ask questions and discuss with other community members
+  - name: 🚀 Features & Enhancements
+    url: https://github.com/ASCENDynamics-NFP/AscendCoopPlatform/discussions/categories/ideas
+    about: Propose new features and enhancements
+  - name: 🐛 Bugs & Issues
+    url: https://github.com/ASCENDynamics-NFP/AscendCoopPlatform/issues/new/choose
+    about: Report bugs and technical issues
+  - name: 💖 Sponsor
+    url: https://github.com/sponsors/ASCENDynamics-NFP
+    about: Support our nonprofit work

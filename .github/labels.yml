@@ -1,0 +1,57 @@
+# Label definitions for the repository
+# Labels match those referenced in ISSUE_TEMPLATE frontmatter
+#
+# To apply these labels in bulk, use the github/labeler action:
+#   - name: Labeler
+#     uses: github/labeler@v5
+
+# Type labels (used by issue templates)
+- name: bug
+  color: d73a4a
+  description: Something isn't working
+
+- name: enhancement
+  color: a2eeef
+  description: Improve an existing feature
+
+- name: feature
+  color: a2eeef
+  description: New feature or request
+
+- name: documentation
+  color: 0075ca
+  description: Documentation or documentation update
+
+- name: task
+  color: d4c5f9
+  description: Individual piece of work
+
+- name: epic
+  color: 5319e7
+  description: Epic - large feature or initiative
+
+# Triage & workflow labels
+- name: needs/triage
+  color: ededed
+  description: Needs triage and review
+
+- name: help wanted
+  color: 008672
+  description: Extra attention is needed
+
+- name: good first issue
+  color: 7057ff
+  description: Good for newcomers
+
+# Priority labels
+- name: priority/high
+  color: ff3d00
+  description: High priority
+
+- name: priority/medium
+  color: fbca04
+  description: Medium priority
+
+- name: priority/low
+  color: 0e8a16
+  description: Low priority

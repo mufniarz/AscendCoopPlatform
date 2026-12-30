@@ -1,0 +1,27 @@
+# Comment line
+# Each line is a file pattern followed by one or more owners.
+# These owners will be the default owners for everything in the repo.
+* @ASCENDynamics-NFP/maintainers
+
+# GitHub workflow files
+/.github/ @ASCENDynamics-NFP/maintainers
+
+# Firebase configuration
+/firebase.json @ASCENDynamics-NFP/maintainers
+
+# Package configuration
+/package*.json @ASCENDynamics-NFP/maintainers
+
+# Documentation
+/docs/ @ASCENDynamics-NFP/maintainers
+*.md @ASCENDynamics-NFP/maintainers
+
+# Angular source code
+/src/ @ASCENDynamics-NFP/maintainers
+
+# Firebase functions
+/functions/ @ASCENDynamics-NFP/maintainers
+
+# Mobile apps
+/ios/ @ASCENDynamics-NFP/maintainers
+/android/ @ASCENDynamics-NFP/maintainers
