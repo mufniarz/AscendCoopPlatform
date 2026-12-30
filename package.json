@@ -20,7 +20,8 @@
     "test:watch": "ng test --watch",
     "lint": "ng lint",
     "clean": "rm -rf node_modules package-lock.json",
-    "postinstall": "patch-package"
+    "postinstall": "patch-package",
+    "check:license-headers": "node scripts/check-license-headers.js"
   },
   "private": true,
   "dependencies": {

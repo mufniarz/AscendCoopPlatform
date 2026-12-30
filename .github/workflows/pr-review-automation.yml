@@ -1,0 +1,71 @@
+# Nonprofit Social Networking Platform: Allowing Users and Organizations to Collaborate.
+# Copyright (C) 2023  ASCENDynamics NFP
+#
+# This file is part of Nonprofit Social Networking Platform.
+#
+# Nonprofit Social Networking Platform is free software: you can redistribute it and/or modify
+# it under the terms of the GNU Affero General Public License as published
+# by the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# Nonprofit Social Networking Platform is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU Affero General Public License for more details.
+#
+# You should have received a copy of the GNU Affero General Public License
+# along with Nonprofit Social Networking Platform.  If not, see <https://www.gnu.org/licenses/>.
+name: PR Review Automation
+
+on:
+  pull_request_target:
+    types: [opened, reopened, ready_for_review]
+
+permissions:
+  pull-requests: write
+  issues: write
+
+jobs:
+  request-review:
+    # Skip draft PRs and bot-authored PRs (e.g. dependabot).
+    if: ${{ github.event.pull_request.draft == false && !endsWith(github.actor, '[bot]') }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Request review from maintainers
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const owners = ['ASCENDynamics-NFP/maintainers'];
+            // Ask for a review from the maintainers team.
+            await github.rest.pulls.requestReviewers({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: context.payload.pull_request.number,
+              reviewers: [],
+              team_reviewers: owners,
+            });
+
+      - name: Comment with first-time contributor note
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const pr = context.payload.pull_request;
+            const isFirstTime = pr.author_association === 'NONE' || pr.author_association === 'CONTRIBUTOR';
+            if (!isFirstTime) return;
+
+            const body = `👋 Thanks so much for opening your first pull request, @${pr.user.login}!
+
+            A maintainer will review your contribution shortly. In the meantime, please make sure:
+
+            - [ ] Your branch is up to date with \`main\`
+            - [ ] Your changes are tested locally (\`npm run test\`)
+            - [ ] You've read the [Contributing Guide](https://github.com/${context.repo.owner}/${context.repo.repo}/blob/main/CONTRIBUTING.md)
+
+            Every contribution helps move this project forward. Welcome! 🎉`;
+
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: pr.number,
+              body,
+            });
